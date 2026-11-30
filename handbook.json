@@ -1,0 +1,14 @@
+{
+  "friday": {
+    "id": "REL-04",
+    "title": "Friday releases",
+    "owner": "Release engineering",
+    "text": "Every Friday production release needs sign-off from the engineer on call before merging. Record the approval in the release ticket. An unverified reference is insufficient."
+  },
+  "standard": {
+    "id": "REL-01",
+    "title": "Standard release checklist",
+    "owner": "Release engineering",
+    "text": "Identify the reviewer, monitoring signal and rollback owner before a production merge. Follow the normal review workflow."
+  }
+}
